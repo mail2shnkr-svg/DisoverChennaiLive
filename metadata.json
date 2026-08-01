@@ -1,0 +1,6 @@
+{
+  "name": "Discover Chennai Live!",
+  "description": "A local events discovery app for Chennai featuring a skeuomorphic warm neutral theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
